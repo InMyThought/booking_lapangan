@@ -1,0 +1,33 @@
+# --- Python & Django Core ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Django Local Settings & Database ---
+# Abaikan database lokal SQLite agar tidak menimpa database tim lain/server
+db.sqlite3
+db.sqlite3-journal
+
+# Abaikan file settings lokal (jika ada)
+local_settings.py
+
+# --- Environment & Security ---
+# SANGAT PENTING: Jangan pernah upload file .env yang berisi password/key!
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- Static & Media Files ---
+# Media adalah file yang diupload user saat aplikasi jalan (gambar profil, dsb)
+media/
+# Static root adalah hasil collectstatic (biasanya untuk production)
+staticfiles/
+
+# --- IDE & Editor System Files ---
+# Folder setting dari VS Code, PyCharm, atau Mac
+.idea/
+.vscode/
+*.swp
+.DS_Store
